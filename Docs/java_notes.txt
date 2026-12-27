@@ -1,0 +1,15 @@
+JAVA NOTES (written by me for the exam)
+
+Topic 1: Loops
+Java has three loops: for, while, and do-while. A do-while loop always runs at least once.
+My favourite trick: use an enhanced for loop (for-each) to read every item of an array.
+
+Topic 2: OOP
+The four pillars of OOP are Encapsulation, Inheritance, Polymorphism and Abstraction.
+Professor Rao says most exam questions are about Polymorphism and Interfaces.
+
+Topic 3: Collections
+ArrayList is fast for reading. LinkedList is better for frequent inserts and deletes.
+HashMap stores key-value pairs and allows one null key.
+
+Java exam format: 20 multiple-choice questions (1 mark each) and 4 coding questions (10 marks each). Total: 60 marks. Passing marks: 24.

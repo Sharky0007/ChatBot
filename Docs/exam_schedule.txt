@@ -1,0 +1,11 @@
+MY EXAM SCHEDULE (Semester 5)
+
+- Java Programming: 10 January 2027, 10:00 AM, Room B-204
+- Mathematics: 15 January 2027, 2:00 PM, Room A-101
+- Database Systems: 20 January 2027, 10:00 AM, Room C-305
+- Operating Systems: 25 January 2027, 2:00 PM, Room A-101
+
+Rules:
+- Carry the college ID card to every exam.
+- Reach the exam hall 20 minutes before the start time.
+- Calculators are allowed only in the Mathematics exam.
